@@ -44,7 +44,7 @@
   {
     title: 'Password Manager',
     description:
-      'A Spring Boot–based Password Manager API built with Java 17, featuring AES-encrypted credential storage, secure password generation, and RESTful endpoints.',
+      'A Spring Boot based Password Manager API built with Java 17, featuring AES-encrypted credential storage, secure password generation, and RESTful endpoints.',
     tech: 'Java, SpingBoot,postman',
     image: 'password-manager.png',
     github: 'https://github.com/sukumarreddyj/password-manager?tab=readme-ov-file',
